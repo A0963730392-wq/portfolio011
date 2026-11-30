@@ -1,0 +1,29 @@
+.a1-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: rgb(154, 218, 255);
+  color: rgb(136, 136, 136);
+}
+.a1-header {
+  margin: 0;
+}
+.a1-header nav a {
+  color: rgb(136, 136, 136);
+  text-decoration: none;
+  margin-left: 20px;
+}
+.hero {
+  min-height: 500px;
+  background:
+    linear-gradient(rgb(154, 218, 255), rgba(255, 255, 255, 0.4)),
+    url("week07/hero.jfif");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgb(136, 136, 136);
+  text-align: center;
+}
